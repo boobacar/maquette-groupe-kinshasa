@@ -13,10 +13,10 @@
   @font-face{font-family:'PMono';src:url('fonts/IBMPlexMono-Regular.ttf');font-weight:400}
 
   :root{
-    --forest:#0F211B; --forest2:#163026;
-    --clay:#A8492A; --brass:#C08A3E;
-    --sand:#F1EADA; --sand2:#E7DECD;
-    --ink:#1A241F; --muted:#6E6A5C; --rule:#CFC4AE;
+    --forest:#0A1F44; --forest2:#081833;
+    --clay:#A8843C; --brass:#D4AF37;
+    --sand:#FBF8F1; --sand2:#F4EFE3;
+    --ink:#1C2430; --muted:#6E7683; --rule:#DFD6C4;
   }
   *{box-sizing:border-box;margin:0;padding:0}
   html{scroll-behavior:smooth}
@@ -65,7 +65,7 @@
   .river{position:absolute;inset:0;z-index:1;opacity:.9;pointer-events:none}
   .river svg{position:absolute;right:-30px;top:-50px;height:120%;width:auto}
 
-  .ticker{background:var(--forest);color:#DDD5C0;overflow:hidden;border-bottom:1px solid #233a30}
+  .ticker{background:var(--forest);color:#E4E7F0;overflow:hidden;border-bottom:1px solid #20304F}
   .ticker .row{display:grid;grid-template-columns:repeat(5,1fr);gap:20px;padding:15px 0;white-space:nowrap;
                font-family:'PMono',monospace;font-size:11.5px;letter-spacing:.2em;text-transform:uppercase}
   .ticker b{display:none}
@@ -89,13 +89,13 @@
   .facts b{display:block;font-family:'PSerif',serif;font-size:26px;color:var(--clay);line-height:1}
   .facts span{font-size:12.5px;color:var(--muted)}
 
-  .flow{background:var(--forest);color:#E7E1D2}
+  .flow{background:var(--forest);color:#EFEFF4}
   .flow .head h2{color:var(--sand)}
   .flow .head .no{color:var(--brass)}
-  .flow .head p.sub{color:#9FAE9F}
+  .flow .head p.sub{color:#A9B2C8}
   .stations{position:relative;margin-left:56px}
   .stations::before{content:"";position:absolute;left:-30px;top:6px;bottom:26px;width:1px;
-                     background:linear-gradient(180deg,var(--brass),#38503F 55%,transparent)}
+                     background:linear-gradient(180deg,var(--brass),#3A4A68 55%,transparent)}
   .station{position:relative;display:grid;grid-template-columns:64px 1fr 260px;gap:28px;
            padding:26px 0;border-bottom:1px solid rgba(231,225,210,.12)}
   .station:last-child{border-bottom:none}
@@ -105,8 +105,8 @@
   .station h3{color:var(--sand);font-size:25px}
   .station .tags{margin-top:9px;display:flex;gap:8px;flex-wrap:wrap}
   .station .tags span{font-family:'PMono',monospace;font-size:9.5px;letter-spacing:.12em;
-                       text-transform:uppercase;color:#CBD7C8;border:1px solid #4A6152;padding:4px 9px}
-  .station .desc{font-size:14.5px;color:#A9B8A6;align-self:center}
+                       text-transform:uppercase;color:#D3DAE8;border:1px solid #46567A;padding:4px 9px}
+  .station .desc{font-size:14.5px;color:#B9C0D4;align-self:center}
 
   .anch{background:var(--sand2);border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
   .anch .editorial{grid-template-columns:1.1fr .9fr}
@@ -124,27 +124,27 @@
   .step h3{font-size:20px;margin:14px 0 10px}
   .step p{font-size:14.5px;color:#4A554D;padding-right:10px}
 
-  .contact{background:var(--forest2);color:#E7E1D2}
+  .contact{background:var(--forest2);color:#EFEFF4}
   .contact .head h2{color:var(--sand)}
   .contact .head .no{color:var(--brass)}
   .cwrap{display:grid;grid-template-columns:1fr 1fr;gap:80px}
   form{display:grid;gap:22px}
   .f label{display:block;font-family:'PMono',monospace;font-size:9.5px;letter-spacing:.22em;
-            text-transform:uppercase;color:#8FA292;margin-bottom:7px}
-  .f input,.f textarea{width:100%;background:none;border:none;border-bottom:1px solid #3C5346;
+            text-transform:uppercase;color:#96A0B8;margin-bottom:7px}
+  .f input,.f textarea{width:100%;background:none;border:none;border-bottom:1px solid #3A4A6A;
                         color:#F1EADA;font-family:'PSans',sans-serif;font-size:15.5px;padding:9px 0;outline:none}
   .f input::placeholder,.f textarea::placeholder{color:#7E9186}
   .f input:focus,.f textarea:focus{border-color:var(--brass)}
   .f textarea{height:70px;resize:none}
   .send{margin-top:6px;justify-self:start;background:var(--brass);color:#20160A;border-color:var(--brass)}
-  .infos .row{padding:16px 0;border-bottom:1px solid #33503F}
+  .infos .row{padding:16px 0;border-bottom:1px solid #2E3E5C}
   .infos .k{font-family:'PMono',monospace;font-size:9.5px;letter-spacing:.22em;text-transform:uppercase;
-             color:#8FA292;margin-bottom:4px}
+             color:#96A0B8;margin-bottom:4px}
   .infos .v{font-size:16px;color:#F1EADA}
   .wa{display:inline-block;margin-top:24px;border:1px solid var(--brass);color:var(--brass);
       padding:13px 22px;font-family:'PMono',monospace;font-size:11px;letter-spacing:.16em;text-transform:uppercase}
 
-  footer{background:var(--forest);color:#93A28F;padding:40px 0;font-size:13px}
+  footer{background:var(--forest);color:#96A0B8;padding:40px 0;font-size:13px}
   .fg{display:flex;justify-content:space-between;gap:36px;flex-wrap:wrap;align-items:center}
   .fg a{margin-right:22px}
   .fg a:hover{color:var(--sand)}
@@ -185,13 +185,13 @@
 </head>
 <body>
 
-<div class="mock">MAQUETTE <b>·</b> direction artistique « fleuve » <b>·</b> contenus, logo et visuels définitifs à intégrer</div>
+<div class="mock">MAQUETTE <b>·</b> QUEEN G INVEST <b>·</b> palette et signature intégrées — contenus et visuels à finaliser</div>
 
 <header>
   <div class="wrap nav">
     <div class="brand">
-      <div class="wm">Groupe</div>
-      <div class="sub">Multisectoriel — Kinshasa</div>
+      <div class="wm">QUEEN <span style="color:#D4AF37">G</span> INVEST</div>
+      <div class="sub">Vision · Growth · Excellence</div>
     </div>
     <nav>
       <ul>
@@ -372,7 +372,7 @@
     <div class="head">
       <div class="no">05</div>
       <div><h2>Écrivons la suite.</h2>
-        <p class="sub" style="color:#9FAE9F">Investisseurs, partenaires, clients : nous répondons
+        <p class="sub" style="color:#A9B2C8">Investisseurs, partenaires, clients : nous répondons
            sous 48 heures ouvrées.</p></div>
     </div>
     <div class="cwrap">
@@ -394,8 +394,8 @@
 
 <footer>
   <div class="wrap fg">
-    <div><b style="font-family:'PSerif',serif;color:var(--sand);font-weight:600">Groupe multisectoriel</b>
-      <span style="display:block;font-size:11.5px;color:#7F8F7C">Kinshasa · RDC — maquette de présentation</span></div>
+    <div><b style="font-family:'PSerif',serif;color:var(--sand);font-weight:600">QUEEN G INVEST</b>
+      <span style="display:block;font-size:11.5px;color:#7E89A3">Kinshasa · RDC — maquette de présentation</span></div>
     <div><a href="#groupe">Le Groupe</a><a href="#secteurs">Secteurs</a><a href="#ancrage">Ancrage</a>
       <a href="#contact">Contact</a><a href="#">Mentions légales</a></div>
     <div>© 2026</div>
